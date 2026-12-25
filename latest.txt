@@ -1,1 +1,1 @@
-Using Lottie Animations With Preset Interactions In Divi 5
+Version 5.21.0
